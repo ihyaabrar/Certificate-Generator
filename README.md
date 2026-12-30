@@ -1,3 +1,10 @@
+> [!NOTE]
+> **CertGen v2 (Offline Bulk Certificate Studio) is now available.**
+> - Try the live browser demo: https://certgen-studio-demo.netlify.app
+> - Full unlimited offline app ($19) or Commercial + Source ($39): https://ihyakpati.gumroad.com/l/certgen-bulk-certificate-studio
+> - Save $9 with the Offline Utility Bundle (CertGen v2 + SuperPDF v2): https://ihyakpati.gumroad.com/l/offline-utility-bundle-certgen-superpdf
+> - Launch discount: use code `LAUNCH30` for 30% off (first 20 buyers).
+
 # 🎓 CertGen — Certificate Generator
 
 Generator sertifikat massal berbasis web. Buat, kustomisasi, dan download ratusan sertifikat sekaligus langsung dari browser — tanpa backend, tanpa server.
